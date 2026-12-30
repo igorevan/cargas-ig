@@ -1,0 +1,20 @@
+{
+  "url" : "https://fhir.saude.gov.br/cargas/ImplementationGuide/br.gov.saude.cargas.fhir",
+  "name" : "CARGASRNDSIG",
+  "title" : "Guia de Implementação dos Modelos de Carga da RNDS",
+  "description" : "Guia de Implementação da Rede Nacional de Dados em Saúde (RNDS)",
+  "status" : "active",
+  "package-id" : "br.gov.saude.cargas.fhir",
+  "ig-ver" : "1.0.0",
+  "date" : "Wed, 30 Dec, 2026 15:56:10 -0300",
+  "dateISO8601" : "2026-12-30T15:56:10-03:00",
+  "errs" : 1,
+  "warnings" : 0,
+  "hints" : 0,
+  "broken-links" : 4,
+  "suppressed-hints" : 1,
+  "suppressed-warnings" : 5,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 1423007240
+}

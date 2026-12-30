@@ -1,0 +1,27 @@
+CARGASRNDSIG : Validation Results
+=========================================
+
+err = 1, warn = 5, info = 1, broken links = 4
+$--
+Generated $--. FHIR version $-- for br.gov.saude.cargas.fhir#$-- (canonical = https://fhir.saude.gov.br/cargas)
+ Build Errors : 4 / 5 / 0
+ /home/igor/igs/cargas-ig/input/myig : 1 / 0 / 2
+</table>
+
+== n/a ==
+WARNING: /home/igor/igs/cargas-ig/output/history.html: This IG generates a page named 'history.html'. That file name is reserved by the publication process, which replaces it with the directory of published versions when the IG is published, so the content generated here will be overwritten and lost. Rename the page to something else (e.g. test-history.html).
+ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 253, column 12: The link '../definitions.xml.zip' for "Definições em XML (.zip)" cannot be resolved
+ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 256, column 12: The link '../definitions.json.zip' for "Definições em JSON (.zip)" cannot be resolved
+ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 271, column 12: The link '../examples.xml.zip' for "Exemplos em XML (.zip)" cannot be resolved
+ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 274, column 12: The link '../examples.json.zip' for "Exemplos em JSON (.zip)" cannot be resolved
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+
+
+== input/myig.xml ==
+ERROR: ImplementationGuide/br.gov.saude.cargas.fhir: ImplementationGuide.definition: ImplementationGuide.definition.resource: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/ImplementationGuide|4.0.1)
+INFORMATION: Resource: The resource ImplementationGuide/br.gov.saude.cargas.fhir could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

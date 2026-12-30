@@ -1,0 +1,7 @@
+[{
+  "id" : "br.gov.saude.cargas.fhir",
+  "type" : "ImplementationGuide",
+  "url" : "https://fhir.saude.gov.br/cargas/ImplementationGuide/br.gov.saude.cargas.fhir",
+  "version" : "1.0.0",
+  "name" : "CARGASRNDSIG"
+}]

@@ -1,0 +1,21 @@
+CARGASRNDSIG : Validation Results
+=========================================
+
+err = 1, warn = 0, info = 0, broken links = 4
+IG Publisher Version: 3.0.12
+Generated Wed Dec 30 15:57:14 BRT 2026. FHIR version 4.0.1 for br.gov.saude.cargas.fhir#1.0.0 (canonical = https://fhir.saude.gov.br/cargas)
+ Build Errors : 4 / 0 / 0
+ /home/igor/igs/cargas-ig/input/myig : 1 / 0 / 2
+</table>
+
+== n/a ==
+ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 253, column 12: The link '../definitions.xml.zip' for "Definições em XML (.zip)" cannot be resolved
+ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 256, column 12: The link '../definitions.json.zip' for "Definições em JSON (.zip)" cannot be resolved
+ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 271, column 12: The link '../examples.xml.zip' for "Exemplos em XML (.zip)" cannot be resolved
+ERROR: pt-BR/downloads.html#/html/body/div/div/div/div/div/div/table/tbody/tr/td/ul/li/a at Line 274, column 12: The link '../examples.json.zip' for "Exemplos em JSON (.zip)" cannot be resolved
+
+
+== input/myig.xml ==
+ERROR: ImplementationGuide/br.gov.saude.cargas.fhir: ImplementationGuide.definition: ImplementationGuide.definition.resource: minimum required = 1, but only found 0 (from http://hl7.org/fhir/StructureDefinition/ImplementationGuide|4.0.1)
+
+
